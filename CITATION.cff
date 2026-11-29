@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "SystemsTheoryAdaptation"
+type: software
+abstract: "MATLAB and Simulink models behind a control-theoretic method that lists the network structures able to deliver perfect adaptation, without a brute-force search."
+authors:
+  - given-names: "Priyan"
+    family-names: "Bhattacharya"
+  - given-names: "Karthik"
+    family-names: "Raman"
+  - given-names: "Arun K."
+    family-names: "Tangirala"
+repository-code: "https://github.com/RamanLab/SystemsTheoryAdaptation"
+url: "https://ramanlab.github.io/software/systemstheoryadaptation/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Discovering adaptation-capable biological network structures using control-theoretic approaches"
+  authors:
+    - given-names: "Priyan"
+      family-names: "Bhattacharya"
+    - given-names: "Karthik"
+      family-names: "Raman"
+    - given-names: "Arun K."
+      family-names: "Tangirala"
+  journal: "PLoS Computational Biology"
+  year: 2022
+  volume: "18"
+  start: "e1009769"
+  doi: "10.1371/journal.pcbi.1009769"
+
